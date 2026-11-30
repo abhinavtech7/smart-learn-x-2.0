@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART LEARN X | Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="logo">⚡ SMART <span>LEARN X</span></div>
+        <p class="menu-label">MAIN MENU</p>
+
+        <button class="menu-btn active"
+            onclick="showSection('dashboard', this)">🏠 Dashboard</button>
+
+        <button class="menu-btn"
+            onclick="showSection('subjects', this)">📚 My Subjects</button>
+
+        <button class="menu-btn"
+            onclick="showSection('performance', this)">📊 Performance</button>
+
+        <button class="menu-btn"
+            onclick="showSection('settings', this)">⚙️ Settings</button>
+
+            <button class="menu-btn" onclick="showSection('quizArena', this)">🧠 Quiz Arena</button>
+
+<button class="menu-btn" onclick="showSection('practiceZone', this)">📝 Practice Zone</button>
+
+<button class="menu-btn" onclick="showSection('studyPlanner', this)">📅 Study Planner</button>
+
+<button class="menu-btn" onclick="showSection('dailyGoals', this)">🎯 Daily Goals</button>
+
+<button class="menu-btn" onclick="showSection('revisionRoom', this)">🃏 Revision Room</button>
+
+<button class="menu-btn" onclick="showSection('focusRoom', this)">⏱️ Focus Room</button>
+
+<button class="menu-btn" onclick="showSection('examCentre', this)">📋 Exam Centre</button>
+
+<button class="menu-btn" onclick="showSection('achievements', this)">🏆 Achievements</button>
+
+<button class="menu-btn" onclick="showSection('aiAssistant', this)">🤖 AI Assistant</button>
+
+<button class="menu-btn" onclick="showSection('formulaBank', this)">➗ Formula Bank</button>
+
+<button class="menu-btn" onclick="showSection('myNotes', this)">📒 My Notes</button>
+
+<button class="menu-btn" onclick="showSection('doubtCorner', this)">💡 Doubt Corner</button>
+
+<button class="menu-btn" onclick="showSection('bookmarks', this)">🔖 Bookmarks</button>
+
+<button class="menu-btn" onclick="showSection('dictionary', this)">📖 Dictionary</button>
+
+<button class="menu-btn" onclick="showSection('certificates', this)">🎖️ Certificates</button>
+        <div class="sidebar-bottom">
+            <div class="mini-card">
+                <h3>✨ Keep Learning!</h3>
+                <p>Small steps create big success.</p>
+            </div>
+            <p>SMART LEARN X © 2026</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="top-label">WELCOME TO YOUR LEARNING SPACE</p>
+                <h1 id="pageTitle">Student Dashboard</h1>
+            </div>
+            <div class="profile-box">
+                <div class="profile-icon">🎓</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>CBSE Board</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page">
+
+            <div class="hero">
+                <div class="hero-content">
+                    <span class="hero-tag">YOUR SMART STUDY PARTNER</span>
+                    <h1>Learn Smarter.<br>Achieve Bigger. 🚀</h1>
+                    <p>
+                        Explore your subjects, learn new concepts,
+                        practice questions and improve your performance.
+                    </p>
+                    <button class="primary-btn"
+                        onclick="showSection('subjects')">
+                        Explore Subjects →
+                    </button>
+                </div>
+                <div class="hero-icon">📚</div>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-card">
+                    <span>🎓</span>
+                    <p>Available Classes</p>
+                    <h2>02</h2>
+                    <small>Class 9 & 10</small>
+                </div>
+                <div class="stat-card">
+                    <span>📖</span>
+                    <p>Core Subjects</p>
+                    <h2>03</h2>
+                    <small>Learn Every Day</small>
+                </div>
+                <div class="stat-card">
+                    <span>🏆</span>
+                    <p>Your Goal</p>
+                    <h2>100%</h2>
+                    <small>Keep Improving</small>
+                </div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">START YOUR JOURNEY</span>
+                    <h2>Choose Your Class</h2>
+                    <p>Select a class to explore study material.</p>
+                </div>
+            </div>
+
+            <div class="class-grid">
+                <div class="class-card class-nine"
+                    onclick="openClass(9)">
+                    <div class="class-top">
+                        <span class="class-number">09</span>
+                        <span class="class-emoji">🎓</span>
+                    </div>
+                    <span class="class-label">CBSE BOARD</span>
+                    <h2>Class 9</h2>
+                    <p>Notes, chapter questions and practice quizzes.</p>
+                    <span class="class-link">Explore Class →</span>
+                </div>
+
+                <div class="class-card class-ten"
+                    onclick="openClass(10)">
+                    <div class="class-top">
+                        <span class="class-number">10</span>
+                        <span class="class-emoji">🏆</span>
+                    </div>
+                    <span class="class-label">CBSE BOARD</span>
+                    <h2>Class 10</h2>
+                    <p>Prepare for exams with smart learning tools.</p>
+                    <span class="class-link">Explore Class →</span>
+                </div>
+            </div>
+
+            <footer>Made for Smart Learners | SMART LEARN X</footer>
+        </section>
+
+        <!-- SUBJECT SELECTION -->
+        <section id="subjects" class="page hidden">
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">LEARNING SPACE</span>
+                    <h1>My Subjects 📚</h1>
+                    <p>Choose your class to continue.</p>
+                </div>
+            </div>
+
+            <div class="class-grid">
+                <div class="class-card class-nine"
+                    onclick="openClass(9)">
+                    <span class="class-number">09</span>
+                    <h2>Class 9</h2>
+                    <p>Open Class 9 study material.</p>
+                    <span class="class-link">Open Class →</span>
+                </div>
+
+                <div class="class-card class-ten"
+                    onclick="openClass(10)">
+                    <span class="class-number">10</span>
+                    <h2>Class 10</h2>
+                    <p>Open Class 10 study material.</p>
+                    <span class="class-link">Open Class →</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLASS PAGE -->
+        <section id="classPage" class="page hidden">
+            <button class="back-button"
+                onclick="showSection('dashboard')">← Back to Dashboard</button>
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">SELECT YOUR SUBJECT</span>
+                    <h1 id="classTitle">Class 9 Subjects</h1>
+                    <p>Choose a subject to start learning.</p>
+                </div>
+            </div>
+
+            <div class="subject-grid">
+                <div class="subject-card" onclick="openScience()">
+                    <span>🔬</span>
+                    <h3>Science</h3>
+                    <p>Chapters, notes and MCQ practice.</p>
+                    <b>Open Subject →</b>
+                </div>
+
+                <div class="subject-card" onclick="openMathForClass()">
+                    <span>➗</span>
+                    <h3>Mathematics</h3>
+                    <p>Formulas, examples and exercises.</p>
+                    <b>Open Subject →</b>
+                </div>
+
+                <div class="subject-card"
+                    onclick="openSSTForClass()">
+                    <span>🌍</span>
+                    <h3>Social Science</h3
+                    <p>History, Geography and Civics.</p>
+                    <b>Open Subject →</b>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCIENCE CHAPTERS -->
+        <section id="sciencePage" class="page hidden">
+            <button class="back-button" onclick="backToClass()">
+                ← Back to Subjects
+            </button>
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">CHAPTER LIBRARY</span>
+                    <h1 id="scienceTitle">Science Chapters</h1>
+                    <p>Select a chapter to study.</p>
+                </div>
+            </div>
+            <div id="chapterList"></div>
+        </section>
+
+        <!-- CHAPTER CONTENT -->
+        <section id="chapterPage" class="page hidden">
+            <button class="back-button" onclick="openScience()">
+                ← Back to Chapters
+            </button>
+            <h1 id="chapterTitle">Chapter Study</h1>
+            <div id="chapterContent"></div>
+        </section>
+
+        <!-- PERFORMANCE -->
+        <section id="performance" class="page hidden">
+            <div class="hero">
+                <span class="hero-tag">YOUR PROGRESS</span>
+                <h1>My Performance 📊</h1>
+                <p>Track your learning and quiz results.</p>
+            </div>
+            <div class="stats-container">
+                <div class="stat-card">
+                    <span>📝</span>
+                    <p>Quizzes Completed</p>
+                    <h2 id="quizCount">0</h2>
+                </div>
+                <div class="stat-card">
+                    <span>📈</span>
+                    <p>Average Score</p>
+                    <h2 id="averageScore">0%</h2>
+                </div>
+                <div class="stat-card">
+                    <span>🏆</span>
+                    <p>Best Score</p>
+                    <h2 id="bestScore">0%</h2>
+                </div>
+            </div>
+            <div class="content-card">
+                <h2>Learning Journey</h2>
+                <p>Your quiz results will appear here.</p>
+            </div>
+        </section>
+
+        <!-- SETTINGS -->
+        <section id="settings" class="page hidden">
+            <div class="hero">
+                <span class="hero-tag">PERSONALIZE YOUR SPACE</span>
+                <h1>Settings ⚙️</h1>
+                <p>Website information and learning preferences.</p>
+            </div>
+            <div class="content-card">
+                <h2>Website Information</h2>
+                <p><b>Website:</b> SMART LEARN X</p>
+                <p><b>Board:</b> CBSE</p>
+                <p><b>Classes:</b> 9 and 10</p>
+                <p><b>Subjects:</b> Science, Mathematics, Social Science</p>
+            </div>
+        </section>
+
+        <!-- COMING SOON -->
+        <section id="comingPage" class="page hidden">
+            <button class="back-button" onclick="backToClass()">
+                ← Back to Subjects
+            </button>
+            <div class="hero">
+                <h1 id="comingTitle">Coming Soon</h1>
+                <p id="comingMessage">Study material is being prepared.</p>
+            </div>
+        </section>
+<!-- QUIZ ARENA -->
+<section id="quizArena" class="page hidden">
+   <div id="quizContent">
+    <button onclick="startQuizArena()">🚀 Start Quiz</button>
+</div>
+    <div class="hero">
+        <h1>🧠 Quiz Arena</h1>
+        <p>Test your knowledge and challenge yourself.</p>
+    </div>
+    <div class="content-card">
+        <h2>Choose Your Quiz</h2>
+        <p>Practice chapter-wise MCQs and improve your score.</p>
+    </div>
+</section>
+
+<!-- PRACTICE ZONE -->
+<section id="practiceZone" class="page hidden">
+   
+    <div class="practice-header">
+     <div class="practice-cards">
+    <div class="practice-card">
+        <h2>⭐ Important Questions</h2>
+        <p>Chapter-wise important questions.</p>
+        <button onclick="openPractice('important')">Start Practice</button>
+    </div>
+
+    <div class="practice-card">
+        <h2>📚 Previous Year Questions</h2>
+        <p>Practice previous year questions.</p>
+        <button onclick="openPractice('previous')">Explore Questions</button>
+    </div>
+
+    <div class="practice-card">
+        <h2>📋 Mock Tests</h2>
+        <p>Test your exam preparation.</p>
+        <button onclick="openPractice('mock')">Start Mock Test</button>
+    </div>
+</div>
+
+<div id="practiceContent">
+    <h2>Choose Your Practice Mode</h2>
+    <p>Select any option above to begin.</p>
+</div> 
+        <h1>📝 Practice Zone</h1>
+        <p>Practice More. Learn Better. Score Higher!</p>
+    </div>
+
+    <div class="practice-cards">
+        <div class="practice-card">
+            <h2>⭐ Important Questions</h2>
+            <p>Practice important chapter-wise questions.</p>
+            <button onclick="openPractice('important')">Start Practice</button>
+        </div>
+
+        <div class="practice-card">
+            <h2>📚 Previous Year Questions</h2>
+            <p>Prepare with previous year question sets.</p>
+            <button onclick="openPractice('previous')">Explore Questions</button>
+        </div>
+
+        <div class="practice-card">
+            <h2>📋 Mock Tests</h2>
+            <p>Test your preparation with mock exams.</p>
+            <button onclick="openPractice('mock')">Start Mock Test</button>
+        </div>
+    </div>
+
+    <div id="practiceContent">
+        <h2>Choose Your Practice Mode</h2>
+        <p>Select any option above to begin.</p>
+    </div>
+</section>
+    
+<!-- STUDY PLANNER -->
+<section id="studyPlanner" class="page hidden">
+
+    <div class="practice-header">
+        <h1>📅 Smart Study Planner</h1>
+        <p>Plan Your Day. Achieve Your Goals!</p>
+    </div>
+
+    <div class="planner-card">
+        <h2>➕ Add New Study Task</h2>
+
+        <input type="text" id="plannerSubject"
+            placeholder="Enter Subject Name">
+
+        <input type="text" id="plannerChapter"
+            placeholder="Enter Chapter Name">
+
+        <label>Study Date</label>
+        <input type="date" id="plannerDate">
+
+        <label>Start Time</label>
+        <input type="time" id="plannerStart">
+
+        <label>End Time</label>
+        <input type="time" id="plannerEnd">
+
+        <button onclick="addStudyTask()">
+            Add Study Task
+        </button>
+    </div>
+
+    <div class="planner-card">
+        <h2>📚 My Study Schedule</h2>
+        <div id="plannerTasks">
+            <p>No study tasks added yet.</p>
+        </div>
+    </div>
+
+    <div class="planner-card">
+        <h2>🎯 Daily Progress</h2>
+        <h3 id="plannerProgress">0% Completed</h3>
+
+        <div class="progress-track">
+            <div id="plannerProgressBar"></div>
+        </div>
+    </div>
+
+</section>
+
+   
+
+<!-- DAILY GOALS -->
+<section id="dailyGoals" class="page hidden">
+
+    <div class="practice-header">
+        <h1>🎯 Daily Goals</h1>
+        <p>Set Your Goals. Complete Your Mission!</p>
+    </div>
+
+    <div class="planner-card">
+        <h2>➕ Add Today's Goal</h2>
+
+        <input type="text" id="goalInput"
+            placeholder="Enter your daily goal">
+
+        <button onclick="addDailyGoal()">
+            ➕ Add Goal
+        </button>
+    </div>
+
+    <div class="planner-card">
+        <h2>🏆 My Today's Goals</h2>
+        <div id="goalList">
+            <p>No goals added yet.</p>
+        </div>
+    </div>
+
+    <div class="planner-card">
+        <h2>📊 Daily Goal Progress</h2>
+        <h3 id="goalProgress">0% Completed</h3>
+
+        <div class="progress-track">
+            <div id="goalProgressBar"></div>
+        </div>
+    </div>
+
+</section>
+
+<!-- REVISION ROOM -->
+<section id="revisionRoom" class="page hidden">
+
+    <div class="practice-header">
+        <h1>🃏 Revision Room</h1>
+        <p>Revise Smart. Remember More. Score Better!</p>
+    </div>
+
+    <div class="planner-card">
+        <h2>✨ Add Quick Revision Note</h2>
+
+        <input type="text" id="revisionSubject"
+            placeholder="Enter Subject Name">
+
+        <input type="text" id="revisionTopic"
+            placeholder="Enter Topic Name">
+
+        <textarea id="revisionNote"
+            placeholder="Write your important revision points..."></textarea>
+
+        <button onclick="addRevisionNote()">
+            ➕ Save Revision Note
+        </button>
+    </div>
+
+    <div class="planner-card">
+        <h2>📚 My Revision Library</h2>
+        <div id="revisionList">
+            <p>No revision notes added yet.</p>
+        </div>
+    </div>
+
+    <div class="planner-card">
+        <h2>🎯 Revision Tips</h2>
+        <p>📖 Revise your notes daily.</p>
+        <p>🧠 Focus on important concepts.</p>
+        <p>✍️ Test yourself after revision.</p>
+    </div>
+
+</section>
+
+<!-- FOCUS ROOM -->
+<section id="focusRoom" class="page hidden">
+
+    <div class="practice-header">
+        <h1>⏱️ Focus Room</h1>
+        <p>Stay Focused. Avoid Distractions. Achieve More!</p>
+    </div>
+
+    <div class="planner-card focus-card">
+
+        <h2>🔥 Focus Timer</h2>
+
+        <div class="focus-mode">
+            <button onclick="setFocusTime(25)">Study 25 Min</button>
+            <button onclick="setFocusTime(5)">Short Break 5 Min</button>
+            <button onclick="setFocusTime(15)">Long Break 15 Min</button>
+        </div>
+
+        <div id="focusTimer">25:00</div>
+
+        <p id="focusStatus">Ready to Focus?</p>
+
+        <div class="focus-buttons">
+            <button onclick="startFocusTimer()">▶ Start</button>
+            <button onclick="pauseFocusTimer()">⏸ Pause</button>
+            <button onclick="resetFocusTimer()">↻ Reset</button>
+        </div>
+
+    </div>
+
+    <div class="planner-card">
+        <h2>💡 Focus Tips</h2>
+        <p>📵 Keep your phone away from distractions.</p>
+        <p>📚 Keep your books ready.</p>
+        <p>🎯 Complete one task at a time.</p>
+        <p>☕ Take breaks between study sessions.</p>
+    </div>
+
+</section>
+
+<!-- EXAM CENTRE -->
+<section id="examCentre" class="page hidden">
+    <div class="hero">
+        <h1>📋 Exam Centre</h1>
+        <p>Prepare for your upcoming examinations.</p>
+    </div>
+    <div class="content-card">
+        <h2>Mock Tests</h2>
+        <p>Your exam practice will appear here.</p>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="page hidden">
+    <div class="hero">
+        <h1>🏆 Achievements</h1>
+        <p>Celebrate your learning milestones.</p>
+    </div>
+    <div class="content-card">
+        <h2>My Badges</h2>
+        <p>Your achievements will appear here.</p>
+    </div>
+</section>
+
+<!-- AI ASSISTANT -->
+<section id="aiAssistant" class="page hidden">
+    <div class="hero">
+        <h1>🤖 AI Study Assistant</h1>
+        <p>Your smart learning helper.</p>
+    </div>
+    <div class="content-card">
+        <h2>Ask Your Doubts</h2>
+        <p>AI assistance will be connected later.</p>
+    </div>
+</section>
+
+<!-- FORMULA BANK -->
+<section id="formulaBank" class="page hidden">
+    <div class="hero">
+        <h1>➗ Formula Bank</h1>
+        <p>Find important Maths and Science formulas.</p>
+    </div>
+    <div class="content-card">
+        <h2>Important Formulas</h2>
+        <p>Your formula collection will appear here.</p>
+    </div>
+</section>
+
+<!-- MY NOTES -->
+<section id="myNotes" class="page hidden">
+    <div class="hero">
+        <h1>📒 My Notes</h1>
+        <p>Create and organize your personal notes.</p>
+    </div>
+    <div class="content-card">
+        <h2>Personal Notebook</h2>
+        <p>Your saved notes will appear here.</p>
+    </div>
+</section>
+
+<!-- DOUBT CORNER -->
+<section id="doubtCorner" class="page hidden">
+    <div class="hero">
+        <h1>💡 Doubt Corner</h1>
+        <p>Keep track of difficult questions.</p>
+    </div>
+    <div class="content-card">
+        <h2>My Doubts</h2>
+        <p>Your saved doubts will appear here.</p>
+    </div>
+</section>
+
+<!-- BOOKMARKS -->
+<section id="bookmarks" class="page hidden">
+    <div class="hero">
+        <h1>🔖 Bookmarks</h1>
+        <p>Keep your important study material handy.</p>
+    </div>
+    <div class="content-card">
+        <h2>Saved Items</h2>
+        <p>Your bookmarks will appear here.</p>
+    </div>
+</section>
+
+<!-- DICTIONARY -->
+<section id="dictionary" class="page hidden">
+    <div class="hero">
+        <h1>📖 Dictionary</h1>
+        <p>Explore difficult words and their meanings.</p>
+    </div>
+    <div class="content-card">
+        <h2>Word Library</h2>
+        <p>Your dictionary will appear here.</p>
+    </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="page hidden">
+    <div class="hero">
+        <h1>🎖️ Certificate Centre</h1>
+        <p>View your learning achievements.</p>
+    </div>
+    <div class="content-card">
+        <h2>My Certificates</h2>
+        <p>Your certificates will appear here.</p>
+    </div>
+</section>
+    </main>
+</div>
+
+<script src="dashboard.js"></script>
+<script src="class10.js"></script>
+<script src="class9math.js"></script>
+<script src="class10math.js"></script>
+<script src="class10sst.js"></script>
+<script src="class10science.js"></script>
+</body>
+</html>
