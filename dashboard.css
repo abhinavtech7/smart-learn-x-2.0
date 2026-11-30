@@ -1623,3 +1623,59 @@ button:focus-visible,
         min-height: 225px;
     }
 }
+/* MOBILE PREMIUM SIDEBAR */
+.mobile-menu-toggle {
+    display: none;
+}
+
+.sidebar-overlay {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .mobile-menu-toggle {
+        display: block;
+        position: fixed;
+        top: 15px;
+        left: 15px;
+        z-index: 1002;
+        padding: 10px 14px;
+        border: none;
+        border-radius: 10px;
+        background: #6546e8;
+        color: white;
+        font-size: 22px;
+        cursor: pointer;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 260px;
+        z-index: 1001;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        overflow-y: auto;
+    }
+
+    .sidebar.mobile-open {
+        transform: translateX(0);
+    }
+
+    .sidebar-overlay.show {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.5);
+        z-index: 1000;
+    }
+
+    .main-content {
+        width: 100%;
+        margin-left: 0;
+        padding-top: 65px;
+    }
+}
