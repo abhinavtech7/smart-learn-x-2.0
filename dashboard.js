@@ -1385,3 +1385,7 @@ function resetFocusTimer() {
 }
 
 updateFocusDisplay();
+function toggleMobileMenu() {
+    document.querySelector(".sidebar").classList.toggle("mobile-open");
+    document.querySelector(".sidebar-overlay").classList.toggle("show");
+}
